@@ -1,0 +1,6 @@
+question,retrieved_chunks,top_file,top_similarity
+Where are HTTP requests handled?,5,src/requests/__init__.py,0.5290899276733398
+How are exceptions handled?,5,src/requests/exceptions.py,0.2697397470474243
+Where are the main classes defined?,5,tests/test_requests.py,0.23489946126937866
+Find important utility functions.,5,src/requests/_internal_utils.py,0.1691194772720337
+Where are tests implemented?,5,tests/test_help.py,0.3149174749851227

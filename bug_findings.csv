@@ -1,0 +1,8 @@
+file,line,severity,issue
+src/requests/_types.py,60,INFO,Unresolved development marker
+src/requests/_types.py,61,INFO,Unresolved development marker
+src/requests/adapters.py,715,INFO,Unresolved development marker
+src/requests/hooks.py,29,INFO,Unresolved development marker
+src/requests/models.py,687,INFO,Unresolved development marker
+src/requests/models.py,1016,INFO,Unresolved development marker
+tests/test_testserver.py,97,INFO,Unresolved development marker

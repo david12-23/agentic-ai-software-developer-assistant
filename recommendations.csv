@@ -1,0 +1,48 @@
+file,issue,priority,recommendation
+src/requests/_types.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+src/requests/_types.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+src/requests/adapters.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+src/requests/hooks.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+src/requests/models.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+src/requests/models.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+tests/test_testserver.py,Unresolved development marker,INFO,"Inspect the affected code, validate the input and implement a safe correction."
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/AI_POLICY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+.github/workflows/close-issues.yml,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+HISTORY.md,Large file; consider modularization,REVIEW,Review code structure and improve maintainability.
+HISTORY.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+README.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+README.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+README.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+README.md,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/api.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/api.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/api.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/api.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/auth.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/cookies.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/cookies.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/help.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/models.py,Large file; consider modularization,REVIEW,Review code structure and improve maintainability.
+src/requests/models.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/models.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/sessions.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+src/requests/utils.py,Large file; consider modularization,REVIEW,Review code structure and improve maintainability.
+src/requests/utils.py,Long line; consider formatting,REVIEW,Review code structure and improve maintainability.
+tests/test_requests.py,Large file; consider modularization,REVIEW,Review code structure and improve maintainability.
+tests/test_utils.py,Large file; consider modularization,REVIEW,Review code structure and improve maintainability.

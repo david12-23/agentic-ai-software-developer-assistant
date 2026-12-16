@@ -1,0 +1,4793 @@
+file,function,test_code
+src/requests/__init__.py,check_compatibility,"
+def test_check_compatibility_basic_case():
+    # TODO: Import check_compatibility from the project module.
+    # TODO: Prepare valid inputs.
+    # result = check_compatibility(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/_internal_utils.py,to_native_string,"
+def test_to_native_string_basic_case():
+    # TODO: Import to_native_string from the project module.
+    # TODO: Prepare valid inputs.
+    # result = to_native_string(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/_internal_utils.py,unicode_is_ascii,"
+def test_unicode_is_ascii_basic_case():
+    # TODO: Import unicode_is_ascii from the project module.
+    # TODO: Prepare valid inputs.
+    # result = unicode_is_ascii(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/_types.py,has_read,"
+def test_has_read_basic_case():
+    # TODO: Import has_read from the project module.
+    # TODO: Prepare valid inputs.
+    # result = has_read(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/_types.py,is_prepared,"
+def test_is_prepared_basic_case():
+    # TODO: Import is_prepared from the project module.
+    # TODO: Prepare valid inputs.
+    # result = is_prepared(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/_types.py,read,"
+def test_read_basic_case():
+    # TODO: Import read from the project module.
+    # TODO: Prepare valid inputs.
+    # result = read(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/_types.py,items,"
+def test_items_basic_case():
+    # TODO: Import items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,send,"
+def test_send_basic_case():
+    # TODO: Import send from the project module.
+    # TODO: Prepare valid inputs.
+    # result = send(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,close,"
+def test_close_basic_case():
+    # TODO: Import close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,init_poolmanager,"
+def test_init_poolmanager_basic_case():
+    # TODO: Import init_poolmanager from the project module.
+    # TODO: Prepare valid inputs.
+    # result = init_poolmanager(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,proxy_manager_for,"
+def test_proxy_manager_for_basic_case():
+    # TODO: Import proxy_manager_for from the project module.
+    # TODO: Prepare valid inputs.
+    # result = proxy_manager_for(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,cert_verify,"
+def test_cert_verify_basic_case():
+    # TODO: Import cert_verify from the project module.
+    # TODO: Prepare valid inputs.
+    # result = cert_verify(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,build_response,"
+def test_build_response_basic_case():
+    # TODO: Import build_response from the project module.
+    # TODO: Prepare valid inputs.
+    # result = build_response(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,build_connection_pool_key_attributes,"
+def test_build_connection_pool_key_attributes_basic_case():
+    # TODO: Import build_connection_pool_key_attributes from the project module.
+    # TODO: Prepare valid inputs.
+    # result = build_connection_pool_key_attributes(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,get_connection_with_tls_context,"
+def test_get_connection_with_tls_context_basic_case():
+    # TODO: Import get_connection_with_tls_context from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_connection_with_tls_context(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,get_connection,"
+def test_get_connection_basic_case():
+    # TODO: Import get_connection from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_connection(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,close,"
+def test_close_basic_case():
+    # TODO: Import close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,request_url,"
+def test_request_url_basic_case():
+    # TODO: Import request_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = request_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,add_headers,"
+def test_add_headers_basic_case():
+    # TODO: Import add_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = add_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,proxy_headers,"
+def test_proxy_headers_basic_case():
+    # TODO: Import proxy_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = proxy_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,send,"
+def test_send_basic_case():
+    # TODO: Import send from the project module.
+    # TODO: Prepare valid inputs.
+    # result = send(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/adapters.py,SOCKSProxyManager,"
+def test_SOCKSProxyManager_basic_case():
+    # TODO: Import SOCKSProxyManager from the project module.
+    # TODO: Prepare valid inputs.
+    # result = SOCKSProxyManager(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,request,"
+def test_request_basic_case():
+    # TODO: Import request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,get,"
+def test_get_basic_case():
+    # TODO: Import get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,options,"
+def test_options_basic_case():
+    # TODO: Import options from the project module.
+    # TODO: Prepare valid inputs.
+    # result = options(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,head,"
+def test_head_basic_case():
+    # TODO: Import head from the project module.
+    # TODO: Prepare valid inputs.
+    # result = head(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,post,"
+def test_post_basic_case():
+    # TODO: Import post from the project module.
+    # TODO: Prepare valid inputs.
+    # result = post(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,put,"
+def test_put_basic_case():
+    # TODO: Import put from the project module.
+    # TODO: Prepare valid inputs.
+    # result = put(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,patch,"
+def test_patch_basic_case():
+    # TODO: Import patch from the project module.
+    # TODO: Prepare valid inputs.
+    # result = patch(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/api.py,delete,"
+def test_delete_basic_case():
+    # TODO: Import delete from the project module.
+    # TODO: Prepare valid inputs.
+    # result = delete(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,init_per_thread_state,"
+def test_init_per_thread_state_basic_case():
+    # TODO: Import init_per_thread_state from the project module.
+    # TODO: Prepare valid inputs.
+    # result = init_per_thread_state(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,build_digest_header,"
+def test_build_digest_header_basic_case():
+    # TODO: Import build_digest_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = build_digest_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,handle_redirect,"
+def test_handle_redirect_basic_case():
+    # TODO: Import handle_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = handle_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,handle_401,"
+def test_handle_401_basic_case():
+    # TODO: Import handle_401 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = handle_401(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,KD,"
+def test_KD_basic_case():
+    # TODO: Import KD from the project module.
+    # TODO: Prepare valid inputs.
+    # result = KD(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,md5_utf8,"
+def test_md5_utf8_basic_case():
+    # TODO: Import md5_utf8 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = md5_utf8(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,sha_utf8,"
+def test_sha_utf8_basic_case():
+    # TODO: Import sha_utf8 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = sha_utf8(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,sha256_utf8,"
+def test_sha256_utf8_basic_case():
+    # TODO: Import sha256_utf8 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = sha256_utf8(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/auth.py,sha512_utf8,"
+def test_sha512_utf8_basic_case():
+    # TODO: Import sha512_utf8 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = sha512_utf8(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,extract_cookies_to_jar,"
+def test_extract_cookies_to_jar_basic_case():
+    # TODO: Import extract_cookies_to_jar from the project module.
+    # TODO: Prepare valid inputs.
+    # result = extract_cookies_to_jar(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_cookie_header,"
+def test_get_cookie_header_basic_case():
+    # TODO: Import get_cookie_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_cookie_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,remove_cookie_by_name,"
+def test_remove_cookie_by_name_basic_case():
+    # TODO: Import remove_cookie_by_name from the project module.
+    # TODO: Prepare valid inputs.
+    # result = remove_cookie_by_name(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,create_cookie,"
+def test_create_cookie_basic_case():
+    # TODO: Import create_cookie from the project module.
+    # TODO: Prepare valid inputs.
+    # result = create_cookie(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,morsel_to_cookie,"
+def test_morsel_to_cookie_basic_case():
+    # TODO: Import morsel_to_cookie from the project module.
+    # TODO: Prepare valid inputs.
+    # result = morsel_to_cookie(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,cookiejar_from_dict,"
+def test_cookiejar_from_dict_basic_case():
+    # TODO: Import cookiejar_from_dict from the project module.
+    # TODO: Prepare valid inputs.
+    # result = cookiejar_from_dict(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,cookiejar_from_dict,"
+def test_cookiejar_from_dict_basic_case():
+    # TODO: Import cookiejar_from_dict from the project module.
+    # TODO: Prepare valid inputs.
+    # result = cookiejar_from_dict(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,cookiejar_from_dict,"
+def test_cookiejar_from_dict_basic_case():
+    # TODO: Import cookiejar_from_dict from the project module.
+    # TODO: Prepare valid inputs.
+    # result = cookiejar_from_dict(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,merge_cookies,"
+def test_merge_cookies_basic_case():
+    # TODO: Import merge_cookies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = merge_cookies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_type,"
+def test_get_type_basic_case():
+    # TODO: Import get_type from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_type(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_host,"
+def test_get_host_basic_case():
+    # TODO: Import get_host from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_host(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_origin_req_host,"
+def test_get_origin_req_host_basic_case():
+    # TODO: Import get_origin_req_host from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_origin_req_host(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_full_url,"
+def test_get_full_url_basic_case():
+    # TODO: Import get_full_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_full_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,is_unverifiable,"
+def test_is_unverifiable_basic_case():
+    # TODO: Import is_unverifiable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = is_unverifiable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,has_header,"
+def test_has_header_basic_case():
+    # TODO: Import has_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = has_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_header,"
+def test_get_header_basic_case():
+    # TODO: Import get_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,add_header,"
+def test_add_header_basic_case():
+    # TODO: Import add_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = add_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,add_unredirected_header,"
+def test_add_unredirected_header_basic_case():
+    # TODO: Import add_unredirected_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = add_unredirected_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_new_headers,"
+def test_get_new_headers_basic_case():
+    # TODO: Import get_new_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_new_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,unverifiable,"
+def test_unverifiable_basic_case():
+    # TODO: Import unverifiable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = unverifiable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,origin_req_host,"
+def test_origin_req_host_basic_case():
+    # TODO: Import origin_req_host from the project module.
+    # TODO: Prepare valid inputs.
+    # result = origin_req_host(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,host,"
+def test_host_basic_case():
+    # TODO: Import host from the project module.
+    # TODO: Prepare valid inputs.
+    # result = host(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,info,"
+def test_info_basic_case():
+    # TODO: Import info from the project module.
+    # TODO: Prepare valid inputs.
+    # result = info(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,getheaders,"
+def test_getheaders_basic_case():
+    # TODO: Import getheaders from the project module.
+    # TODO: Prepare valid inputs.
+    # result = getheaders(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get,"
+def test_get_basic_case():
+    # TODO: Import get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,set,"
+def test_set_basic_case():
+    # TODO: Import set from the project module.
+    # TODO: Prepare valid inputs.
+    # result = set(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,iterkeys,"
+def test_iterkeys_basic_case():
+    # TODO: Import iterkeys from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iterkeys(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,keys,"
+def test_keys_basic_case():
+    # TODO: Import keys from the project module.
+    # TODO: Prepare valid inputs.
+    # result = keys(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,itervalues,"
+def test_itervalues_basic_case():
+    # TODO: Import itervalues from the project module.
+    # TODO: Prepare valid inputs.
+    # result = itervalues(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,values,"
+def test_values_basic_case():
+    # TODO: Import values from the project module.
+    # TODO: Prepare valid inputs.
+    # result = values(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,iteritems,"
+def test_iteritems_basic_case():
+    # TODO: Import iteritems from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iteritems(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,items,"
+def test_items_basic_case():
+    # TODO: Import items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,list_domains,"
+def test_list_domains_basic_case():
+    # TODO: Import list_domains from the project module.
+    # TODO: Prepare valid inputs.
+    # result = list_domains(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,list_paths,"
+def test_list_paths_basic_case():
+    # TODO: Import list_paths from the project module.
+    # TODO: Prepare valid inputs.
+    # result = list_paths(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,multiple_domains,"
+def test_multiple_domains_basic_case():
+    # TODO: Import multiple_domains from the project module.
+    # TODO: Prepare valid inputs.
+    # result = multiple_domains(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_dict,"
+def test_get_dict_basic_case():
+    # TODO: Import get_dict from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_dict(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,set_cookie,"
+def test_set_cookie_basic_case():
+    # TODO: Import set_cookie from the project module.
+    # TODO: Prepare valid inputs.
+    # result = set_cookie(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,update,"
+def test_update_basic_case():
+    # TODO: Import update from the project module.
+    # TODO: Prepare valid inputs.
+    # result = update(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,copy,"
+def test_copy_basic_case():
+    # TODO: Import copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/cookies.py,get_policy,"
+def test_get_policy_basic_case():
+    # TODO: Import get_policy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_policy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/help.py,info,"
+def test_info_basic_case():
+    # TODO: Import info from the project module.
+    # TODO: Prepare valid inputs.
+    # result = info(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/help.py,main,"
+def test_main_basic_case():
+    # TODO: Import main from the project module.
+    # TODO: Prepare valid inputs.
+    # result = main(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/hooks.py,default_hooks,"
+def test_default_hooks_basic_case():
+    # TODO: Import default_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = default_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/hooks.py,dispatch_hook,"
+def test_dispatch_hook_basic_case():
+    # TODO: Import dispatch_hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = dispatch_hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,path_url,"
+def test_path_url_basic_case():
+    # TODO: Import path_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = path_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,register_hook,"
+def test_register_hook_basic_case():
+    # TODO: Import register_hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = register_hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,deregister_hook,"
+def test_deregister_hook_basic_case():
+    # TODO: Import deregister_hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = deregister_hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare,"
+def test_prepare_basic_case():
+    # TODO: Import prepare from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare,"
+def test_prepare_basic_case():
+    # TODO: Import prepare from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,copy,"
+def test_copy_basic_case():
+    # TODO: Import copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_method,"
+def test_prepare_method_basic_case():
+    # TODO: Import prepare_method from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_method(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_url,"
+def test_prepare_url_basic_case():
+    # TODO: Import prepare_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_headers,"
+def test_prepare_headers_basic_case():
+    # TODO: Import prepare_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_body,"
+def test_prepare_body_basic_case():
+    # TODO: Import prepare_body from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_body(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_content_length,"
+def test_prepare_content_length_basic_case():
+    # TODO: Import prepare_content_length from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_content_length(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_auth,"
+def test_prepare_auth_basic_case():
+    # TODO: Import prepare_auth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_auth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_cookies,"
+def test_prepare_cookies_basic_case():
+    # TODO: Import prepare_cookies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_cookies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,prepare_hooks,"
+def test_prepare_hooks_basic_case():
+    # TODO: Import prepare_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,ok,"
+def test_ok_basic_case():
+    # TODO: Import ok from the project module.
+    # TODO: Prepare valid inputs.
+    # result = ok(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,is_redirect,"
+def test_is_redirect_basic_case():
+    # TODO: Import is_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = is_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,is_permanent_redirect,"
+def test_is_permanent_redirect_basic_case():
+    # TODO: Import is_permanent_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = is_permanent_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,next,"
+def test_next_basic_case():
+    # TODO: Import next from the project module.
+    # TODO: Prepare valid inputs.
+    # result = next(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,apparent_encoding,"
+def test_apparent_encoding_basic_case():
+    # TODO: Import apparent_encoding from the project module.
+    # TODO: Prepare valid inputs.
+    # result = apparent_encoding(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,iter_content,"
+def test_iter_content_basic_case():
+    # TODO: Import iter_content from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_content(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,iter_content,"
+def test_iter_content_basic_case():
+    # TODO: Import iter_content from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_content(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,iter_content,"
+def test_iter_content_basic_case():
+    # TODO: Import iter_content from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_content(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,iter_lines,"
+def test_iter_lines_basic_case():
+    # TODO: Import iter_lines from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_lines(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,iter_lines,"
+def test_iter_lines_basic_case():
+    # TODO: Import iter_lines from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_lines(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,iter_lines,"
+def test_iter_lines_basic_case():
+    # TODO: Import iter_lines from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_lines(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,content,"
+def test_content_basic_case():
+    # TODO: Import content from the project module.
+    # TODO: Prepare valid inputs.
+    # result = content(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,text,"
+def test_text_basic_case():
+    # TODO: Import text from the project module.
+    # TODO: Prepare valid inputs.
+    # result = text(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,json,"
+def test_json_basic_case():
+    # TODO: Import json from the project module.
+    # TODO: Prepare valid inputs.
+    # result = json(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,links,"
+def test_links_basic_case():
+    # TODO: Import links from the project module.
+    # TODO: Prepare valid inputs.
+    # result = links(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,raise_for_status,"
+def test_raise_for_status_basic_case():
+    # TODO: Import raise_for_status from the project module.
+    # TODO: Prepare valid inputs.
+    # result = raise_for_status(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,close,"
+def test_close_basic_case():
+    # TODO: Import close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/models.py,generate,"
+def test_generate_basic_case():
+    # TODO: Import generate from the project module.
+    # TODO: Prepare valid inputs.
+    # result = generate(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,merge_setting,"
+def test_merge_setting_basic_case():
+    # TODO: Import merge_setting from the project module.
+    # TODO: Prepare valid inputs.
+    # result = merge_setting(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,merge_hooks,"
+def test_merge_hooks_basic_case():
+    # TODO: Import merge_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = merge_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,session,"
+def test_session_basic_case():
+    # TODO: Import session from the project module.
+    # TODO: Prepare valid inputs.
+    # result = session(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,send,"
+def test_send_basic_case():
+    # TODO: Import send from the project module.
+    # TODO: Prepare valid inputs.
+    # result = send(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,get_redirect_target,"
+def test_get_redirect_target_basic_case():
+    # TODO: Import get_redirect_target from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_redirect_target(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,should_strip_auth,"
+def test_should_strip_auth_basic_case():
+    # TODO: Import should_strip_auth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = should_strip_auth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,resolve_redirects,"
+def test_resolve_redirects_basic_case():
+    # TODO: Import resolve_redirects from the project module.
+    # TODO: Prepare valid inputs.
+    # result = resolve_redirects(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,rebuild_auth,"
+def test_rebuild_auth_basic_case():
+    # TODO: Import rebuild_auth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = rebuild_auth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,rebuild_proxies,"
+def test_rebuild_proxies_basic_case():
+    # TODO: Import rebuild_proxies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = rebuild_proxies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,rebuild_method,"
+def test_rebuild_method_basic_case():
+    # TODO: Import rebuild_method from the project module.
+    # TODO: Prepare valid inputs.
+    # result = rebuild_method(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,prepare_request,"
+def test_prepare_request_basic_case():
+    # TODO: Import prepare_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,request,"
+def test_request_basic_case():
+    # TODO: Import request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,get,"
+def test_get_basic_case():
+    # TODO: Import get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,options,"
+def test_options_basic_case():
+    # TODO: Import options from the project module.
+    # TODO: Prepare valid inputs.
+    # result = options(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,head,"
+def test_head_basic_case():
+    # TODO: Import head from the project module.
+    # TODO: Prepare valid inputs.
+    # result = head(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,post,"
+def test_post_basic_case():
+    # TODO: Import post from the project module.
+    # TODO: Prepare valid inputs.
+    # result = post(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,put,"
+def test_put_basic_case():
+    # TODO: Import put from the project module.
+    # TODO: Prepare valid inputs.
+    # result = put(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,patch,"
+def test_patch_basic_case():
+    # TODO: Import patch from the project module.
+    # TODO: Prepare valid inputs.
+    # result = patch(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,delete,"
+def test_delete_basic_case():
+    # TODO: Import delete from the project module.
+    # TODO: Prepare valid inputs.
+    # result = delete(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,send,"
+def test_send_basic_case():
+    # TODO: Import send from the project module.
+    # TODO: Prepare valid inputs.
+    # result = send(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,merge_environment_settings,"
+def test_merge_environment_settings_basic_case():
+    # TODO: Import merge_environment_settings from the project module.
+    # TODO: Prepare valid inputs.
+    # result = merge_environment_settings(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,get_adapter,"
+def test_get_adapter_basic_case():
+    # TODO: Import get_adapter from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_adapter(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,close,"
+def test_close_basic_case():
+    # TODO: Import close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/sessions.py,mount,"
+def test_mount_basic_case():
+    # TODO: Import mount from the project module.
+    # TODO: Prepare valid inputs.
+    # result = mount(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/status_codes.py,doc,"
+def test_doc_basic_case():
+    # TODO: Import doc from the project module.
+    # TODO: Prepare valid inputs.
+    # result = doc(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/structures.py,lower_items,"
+def test_lower_items_basic_case():
+    # TODO: Import lower_items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = lower_items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/structures.py,copy,"
+def test_copy_basic_case():
+    # TODO: Import copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/structures.py,get,"
+def test_get_basic_case():
+    # TODO: Import get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/structures.py,get,"
+def test_get_basic_case():
+    # TODO: Import get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/structures.py,get,"
+def test_get_basic_case():
+    # TODO: Import get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,dict_to_sequence,"
+def test_dict_to_sequence_basic_case():
+    # TODO: Import dict_to_sequence from the project module.
+    # TODO: Prepare valid inputs.
+    # result = dict_to_sequence(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,super_len,"
+def test_super_len_basic_case():
+    # TODO: Import super_len from the project module.
+    # TODO: Prepare valid inputs.
+    # result = super_len(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_netrc_auth,"
+def test_get_netrc_auth_basic_case():
+    # TODO: Import get_netrc_auth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_netrc_auth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,guess_filename,"
+def test_guess_filename_basic_case():
+    # TODO: Import guess_filename from the project module.
+    # TODO: Prepare valid inputs.
+    # result = guess_filename(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,extract_zipped_paths,"
+def test_extract_zipped_paths_basic_case():
+    # TODO: Import extract_zipped_paths from the project module.
+    # TODO: Prepare valid inputs.
+    # result = extract_zipped_paths(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,atomic_open,"
+def test_atomic_open_basic_case():
+    # TODO: Import atomic_open from the project module.
+    # TODO: Prepare valid inputs.
+    # result = atomic_open(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,from_key_val_list,"
+def test_from_key_val_list_basic_case():
+    # TODO: Import from_key_val_list from the project module.
+    # TODO: Prepare valid inputs.
+    # result = from_key_val_list(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,to_key_val_list,"
+def test_to_key_val_list_basic_case():
+    # TODO: Import to_key_val_list from the project module.
+    # TODO: Prepare valid inputs.
+    # result = to_key_val_list(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,to_key_val_list,"
+def test_to_key_val_list_basic_case():
+    # TODO: Import to_key_val_list from the project module.
+    # TODO: Prepare valid inputs.
+    # result = to_key_val_list(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,to_key_val_list,"
+def test_to_key_val_list_basic_case():
+    # TODO: Import to_key_val_list from the project module.
+    # TODO: Prepare valid inputs.
+    # result = to_key_val_list(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,parse_list_header,"
+def test_parse_list_header_basic_case():
+    # TODO: Import parse_list_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = parse_list_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,parse_dict_header,"
+def test_parse_dict_header_basic_case():
+    # TODO: Import parse_dict_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = parse_dict_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,unquote_header_value,"
+def test_unquote_header_value_basic_case():
+    # TODO: Import unquote_header_value from the project module.
+    # TODO: Prepare valid inputs.
+    # result = unquote_header_value(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,dict_from_cookiejar,"
+def test_dict_from_cookiejar_basic_case():
+    # TODO: Import dict_from_cookiejar from the project module.
+    # TODO: Prepare valid inputs.
+    # result = dict_from_cookiejar(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,add_dict_to_cookiejar,"
+def test_add_dict_to_cookiejar_basic_case():
+    # TODO: Import add_dict_to_cookiejar from the project module.
+    # TODO: Prepare valid inputs.
+    # result = add_dict_to_cookiejar(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_encodings_from_content,"
+def test_get_encodings_from_content_basic_case():
+    # TODO: Import get_encodings_from_content from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_encodings_from_content(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_encoding_from_headers,"
+def test_get_encoding_from_headers_basic_case():
+    # TODO: Import get_encoding_from_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_encoding_from_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,stream_decode_response_unicode,"
+def test_stream_decode_response_unicode_basic_case():
+    # TODO: Import stream_decode_response_unicode from the project module.
+    # TODO: Prepare valid inputs.
+    # result = stream_decode_response_unicode(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,iter_slices,"
+def test_iter_slices_basic_case():
+    # TODO: Import iter_slices from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_slices(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,iter_slices,"
+def test_iter_slices_basic_case():
+    # TODO: Import iter_slices from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_slices(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,iter_slices,"
+def test_iter_slices_basic_case():
+    # TODO: Import iter_slices from the project module.
+    # TODO: Prepare valid inputs.
+    # result = iter_slices(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_unicode_from_response,"
+def test_get_unicode_from_response_basic_case():
+    # TODO: Import get_unicode_from_response from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_unicode_from_response(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,unquote_unreserved,"
+def test_unquote_unreserved_basic_case():
+    # TODO: Import unquote_unreserved from the project module.
+    # TODO: Prepare valid inputs.
+    # result = unquote_unreserved(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,requote_uri,"
+def test_requote_uri_basic_case():
+    # TODO: Import requote_uri from the project module.
+    # TODO: Prepare valid inputs.
+    # result = requote_uri(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,address_in_network,"
+def test_address_in_network_basic_case():
+    # TODO: Import address_in_network from the project module.
+    # TODO: Prepare valid inputs.
+    # result = address_in_network(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,dotted_netmask,"
+def test_dotted_netmask_basic_case():
+    # TODO: Import dotted_netmask from the project module.
+    # TODO: Prepare valid inputs.
+    # result = dotted_netmask(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,is_ipv4_address,"
+def test_is_ipv4_address_basic_case():
+    # TODO: Import is_ipv4_address from the project module.
+    # TODO: Prepare valid inputs.
+    # result = is_ipv4_address(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,is_valid_cidr,"
+def test_is_valid_cidr_basic_case():
+    # TODO: Import is_valid_cidr from the project module.
+    # TODO: Prepare valid inputs.
+    # result = is_valid_cidr(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,set_environ,"
+def test_set_environ_basic_case():
+    # TODO: Import set_environ from the project module.
+    # TODO: Prepare valid inputs.
+    # result = set_environ(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,should_bypass_proxies,"
+def test_should_bypass_proxies_basic_case():
+    # TODO: Import should_bypass_proxies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = should_bypass_proxies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_environ_proxies,"
+def test_get_environ_proxies_basic_case():
+    # TODO: Import get_environ_proxies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_environ_proxies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,select_proxy,"
+def test_select_proxy_basic_case():
+    # TODO: Import select_proxy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = select_proxy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,resolve_proxies,"
+def test_resolve_proxies_basic_case():
+    # TODO: Import resolve_proxies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = resolve_proxies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,default_user_agent,"
+def test_default_user_agent_basic_case():
+    # TODO: Import default_user_agent from the project module.
+    # TODO: Prepare valid inputs.
+    # result = default_user_agent(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,default_headers,"
+def test_default_headers_basic_case():
+    # TODO: Import default_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = default_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,parse_header_links,"
+def test_parse_header_links_basic_case():
+    # TODO: Import parse_header_links from the project module.
+    # TODO: Prepare valid inputs.
+    # result = parse_header_links(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,guess_json_utf,"
+def test_guess_json_utf_basic_case():
+    # TODO: Import guess_json_utf from the project module.
+    # TODO: Prepare valid inputs.
+    # result = guess_json_utf(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,prepend_scheme_if_needed,"
+def test_prepend_scheme_if_needed_basic_case():
+    # TODO: Import prepend_scheme_if_needed from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepend_scheme_if_needed(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_auth_from_url,"
+def test_get_auth_from_url_basic_case():
+    # TODO: Import get_auth_from_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_auth_from_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,check_header_validity,"
+def test_check_header_validity_basic_case():
+    # TODO: Import check_header_validity from the project module.
+    # TODO: Prepare valid inputs.
+    # result = check_header_validity(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,urldefragauth,"
+def test_urldefragauth_basic_case():
+    # TODO: Import urldefragauth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = urldefragauth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,rewind_body,"
+def test_rewind_body_basic_case():
+    # TODO: Import rewind_body from the project module.
+    # TODO: Prepare valid inputs.
+    # result = rewind_body(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,proxy_bypass_registry,"
+def test_proxy_bypass_registry_basic_case():
+    # TODO: Import proxy_bypass_registry from the project module.
+    # TODO: Prepare valid inputs.
+    # result = proxy_bypass_registry(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,proxy_bypass,"
+def test_proxy_bypass_basic_case():
+    # TODO: Import proxy_bypass from the project module.
+    # TODO: Prepare valid inputs.
+    # result = proxy_bypass(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+src/requests/utils.py,get_proxy,"
+def test_get_proxy_basic_case():
+    # TODO: Import get_proxy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_proxy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/compat.py,u,"
+def test_u_basic_case():
+    # TODO: Import u from the project module.
+    # TODO: Prepare valid inputs.
+    # result = u(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/conftest.py,prepare_url,"
+def test_prepare_url_basic_case():
+    # TODO: Import prepare_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = prepare_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/conftest.py,clean_proxy_environ,"
+def test_clean_proxy_environ_basic_case():
+    # TODO: Import clean_proxy_environ from the project module.
+    # TODO: Prepare valid inputs.
+    # result = clean_proxy_environ(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/conftest.py,httpbin,"
+def test_httpbin_basic_case():
+    # TODO: Import httpbin from the project module.
+    # TODO: Prepare valid inputs.
+    # result = httpbin(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/conftest.py,httpbin_secure,"
+def test_httpbin_secure_basic_case():
+    # TODO: Import httpbin_secure from the project module.
+    # TODO: Prepare valid inputs.
+    # result = httpbin_secure(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/conftest.py,nosan_server,"
+def test_nosan_server_basic_case():
+    # TODO: Import nosan_server from the project module.
+    # TODO: Prepare valid inputs.
+    # result = nosan_server(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/conftest.py,inner,"
+def test_inner_basic_case():
+    # TODO: Import inner from the project module.
+    # TODO: Prepare valid inputs.
+    # result = inner(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_adapters.py,test_request_url_handles_leading_path_separators,"
+def test_test_request_url_handles_leading_path_separators_basic_case():
+    # TODO: Import test_request_url_handles_leading_path_separators from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_url_handles_leading_path_separators(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_help.py,test_system_ssl,"
+def test_test_system_ssl_basic_case():
+    # TODO: Import test_system_ssl from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_system_ssl(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_help.py,test_idna_without_version_attribute,"
+def test_test_idna_without_version_attribute_basic_case():
+    # TODO: Import test_idna_without_version_attribute from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_idna_without_version_attribute(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_help.py,test_idna_with_version_attribute,"
+def test_test_idna_with_version_attribute_basic_case():
+    # TODO: Import test_idna_with_version_attribute from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_idna_with_version_attribute(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_hooks.py,hook,"
+def test_hook_basic_case():
+    # TODO: Import hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_hooks.py,test_hooks,"
+def test_test_hooks_basic_case():
+    # TODO: Import test_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_hooks.py,test_default_hooks,"
+def test_test_default_hooks_basic_case():
+    # TODO: Import test_default_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_default_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,echo_response_handler,"
+def test_echo_response_handler_basic_case():
+    # TODO: Import echo_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = echo_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_chunked_upload,"
+def test_test_chunked_upload_basic_case():
+    # TODO: Import test_chunked_upload from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_chunked_upload(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_chunked_encoding_error,"
+def test_test_chunked_encoding_error_basic_case():
+    # TODO: Import test_chunked_encoding_error from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_chunked_encoding_error(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_chunked_upload_uses_only_specified_host_header,"
+def test_test_chunked_upload_uses_only_specified_host_header_basic_case():
+    # TODO: Import test_chunked_upload_uses_only_specified_host_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_chunked_upload_uses_only_specified_host_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_chunked_upload_doesnt_skip_host_header,"
+def test_test_chunked_upload_doesnt_skip_host_header_basic_case():
+    # TODO: Import test_chunked_upload_doesnt_skip_host_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_chunked_upload_doesnt_skip_host_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_conflicting_content_lengths,"
+def test_test_conflicting_content_lengths_basic_case():
+    # TODO: Import test_conflicting_content_lengths from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_conflicting_content_lengths(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_digestauth_401_count_reset_on_redirect,"
+def test_test_digestauth_401_count_reset_on_redirect_basic_case():
+    # TODO: Import test_digestauth_401_count_reset_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_digestauth_401_count_reset_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_digestauth_401_only_sent_once,"
+def test_test_digestauth_401_only_sent_once_basic_case():
+    # TODO: Import test_digestauth_401_only_sent_once from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_digestauth_401_only_sent_once(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_digestauth_only_on_4xx,"
+def test_test_digestauth_only_on_4xx_basic_case():
+    # TODO: Import test_digestauth_only_on_4xx from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_digestauth_only_on_4xx(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_use_proxy_from_environment,"
+def test_test_use_proxy_from_environment_basic_case():
+    # TODO: Import test_use_proxy_from_environment from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_use_proxy_from_environment(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_redirect_rfc1808_to_non_ascii_location,"
+def test_test_redirect_rfc1808_to_non_ascii_location_basic_case():
+    # TODO: Import test_redirect_rfc1808_to_non_ascii_location from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_redirect_rfc1808_to_non_ascii_location(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_fragment_not_sent_with_request,"
+def test_test_fragment_not_sent_with_request_basic_case():
+    # TODO: Import test_fragment_not_sent_with_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_fragment_not_sent_with_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_fragment_update_on_redirect,"
+def test_test_fragment_update_on_redirect_basic_case():
+    # TODO: Import test_fragment_update_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_fragment_update_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,test_json_decode_compatibility_for_alt_utf_encodings,"
+def test_test_json_decode_compatibility_for_alt_utf_encodings_basic_case():
+    # TODO: Import test_json_decode_compatibility_for_alt_utf_encodings from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_decode_compatibility_for_alt_utf_encodings(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,incomplete_chunked_response_handler,"
+def test_incomplete_chunked_response_handler_basic_case():
+    # TODO: Import incomplete_chunked_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = incomplete_chunked_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,multiple_content_length_response_handler,"
+def test_multiple_content_length_response_handler_basic_case():
+    # TODO: Import multiple_content_length_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = multiple_content_length_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,digest_response_handler,"
+def test_digest_response_handler_basic_case():
+    # TODO: Import digest_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = digest_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,digest_failed_response_handler,"
+def test_digest_failed_response_handler_basic_case():
+    # TODO: Import digest_failed_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = digest_failed_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,digest_response_handler,"
+def test_digest_response_handler_basic_case():
+    # TODO: Import digest_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = digest_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,redirect_resp_handler,"
+def test_redirect_resp_handler_basic_case():
+    # TODO: Import redirect_resp_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = redirect_resp_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,response_handler,"
+def test_response_handler_basic_case():
+    # TODO: Import response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_lowlevel.py,response_handler,"
+def test_response_handler_basic_case():
+    # TODO: Import response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_packages.py,test_can_access_urllib3_attribute,"
+def test_test_can_access_urllib3_attribute_basic_case():
+    # TODO: Import test_can_access_urllib3_attribute from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_can_access_urllib3_attribute(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_packages.py,test_can_access_idna_attribute,"
+def test_test_can_access_idna_attribute_basic_case():
+    # TODO: Import test_can_access_idna_attribute from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_can_access_idna_attribute(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_packages.py,test_can_access_chardet_attribute,"
+def test_test_can_access_chardet_attribute_basic_case():
+    # TODO: Import test_can_access_chardet_attribute from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_can_access_chardet_attribute(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_json_encodes_as_bytes,"
+def test_test_json_encodes_as_bytes_basic_case():
+    # TODO: Import test_json_encodes_as_bytes from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_encodes_as_bytes(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_requests_are_updated_each_time,"
+def test_test_requests_are_updated_each_time_basic_case():
+    # TODO: Import test_requests_are_updated_each_time from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_requests_are_updated_each_time(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_env_vars_override_default,"
+def test_test_proxy_env_vars_override_default_basic_case():
+    # TODO: Import test_proxy_env_vars_override_default from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_env_vars_override_default(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_data_argument_accepts_tuples,"
+def test_test_data_argument_accepts_tuples_basic_case():
+    # TODO: Import test_data_argument_accepts_tuples from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_data_argument_accepts_tuples(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepared_copy,"
+def test_test_prepared_copy_basic_case():
+    # TODO: Import test_prepared_copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepared_copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_urllib3_retries,"
+def test_test_urllib3_retries_basic_case():
+    # TODO: Import test_urllib3_retries from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_urllib3_retries(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_urllib3_pool_connection_closed,"
+def test_test_urllib3_pool_connection_closed_basic_case():
+    # TODO: Import test_urllib3_pool_connection_closed from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_urllib3_pool_connection_closed(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_content_length_for_bytes_data,"
+def test_test_content_length_for_bytes_data_basic_case():
+    # TODO: Import test_content_length_for_bytes_data from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_content_length_for_bytes_data(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_content_length_for_string_data_counts_bytes,"
+def test_test_content_length_for_string_data_counts_bytes_basic_case():
+    # TODO: Import test_content_length_for_string_data_counts_bytes from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_content_length_for_string_data_counts_bytes(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_json_decode_errors_are_serializable_deserializable,"
+def test_test_json_decode_errors_are_serializable_deserializable_basic_case():
+    # TODO: Import test_json_decode_errors_are_serializable_deserializable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_decode_errors_are_serializable_deserializable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_entry_points,"
+def test_test_entry_points_basic_case():
+    # TODO: Import test_entry_points from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_entry_points(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_invalid_url,"
+def test_test_invalid_url_basic_case():
+    # TODO: Import test_invalid_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_basic_building,"
+def test_test_basic_building_basic_case():
+    # TODO: Import test_basic_building from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basic_building(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_no_content_length,"
+def test_test_no_content_length_basic_case():
+    # TODO: Import test_no_content_length from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_no_content_length(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_no_body_content_length,"
+def test_test_no_body_content_length_basic_case():
+    # TODO: Import test_no_body_content_length from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_no_body_content_length(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_empty_content_length,"
+def test_test_empty_content_length_basic_case():
+    # TODO: Import test_empty_content_length from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_empty_content_length(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_override_content_length,"
+def test_test_override_content_length_basic_case():
+    # TODO: Import test_override_content_length from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_override_content_length(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_path_is_not_double_encoded,"
+def test_test_path_is_not_double_encoded_basic_case():
+    # TODO: Import test_path_is_not_double_encoded from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_path_is_not_double_encoded(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_params_are_added_before_fragment,"
+def test_test_params_are_added_before_fragment_basic_case():
+    # TODO: Import test_params_are_added_before_fragment from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_params_are_added_before_fragment(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_params_original_order_is_preserved_by_default,"
+def test_test_params_original_order_is_preserved_by_default_basic_case():
+    # TODO: Import test_params_original_order_is_preserved_by_default from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_params_original_order_is_preserved_by_default(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_params_bytes_are_encoded,"
+def test_test_params_bytes_are_encoded_basic_case():
+    # TODO: Import test_params_bytes_are_encoded from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_params_bytes_are_encoded(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_binary_put,"
+def test_test_binary_put_basic_case():
+    # TODO: Import test_binary_put from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_binary_put(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_whitespaces_are_removed_from_url,"
+def test_test_whitespaces_are_removed_from_url_basic_case():
+    # TODO: Import test_whitespaces_are_removed_from_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_whitespaces_are_removed_from_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_mixed_case_scheme_acceptable,"
+def test_test_mixed_case_scheme_acceptable_basic_case():
+    # TODO: Import test_mixed_case_scheme_acceptable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_mixed_case_scheme_acceptable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_200_OK_GET_ALTERNATIVE,"
+def test_test_HTTP_200_OK_GET_ALTERNATIVE_basic_case():
+    # TODO: Import test_HTTP_200_OK_GET_ALTERNATIVE from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_200_OK_GET_ALTERNATIVE(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_302_ALLOW_REDIRECT_GET,"
+def test_test_HTTP_302_ALLOW_REDIRECT_GET_basic_case():
+    # TODO: Import test_HTTP_302_ALLOW_REDIRECT_GET from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_302_ALLOW_REDIRECT_GET(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_redirect_history_no_self_reference,"
+def test_test_redirect_history_no_self_reference_basic_case():
+    # TODO: Import test_redirect_history_no_self_reference from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_redirect_history_no_self_reference(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_307_ALLOW_REDIRECT_POST,"
+def test_test_HTTP_307_ALLOW_REDIRECT_POST_basic_case():
+    # TODO: Import test_HTTP_307_ALLOW_REDIRECT_POST from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_307_ALLOW_REDIRECT_POST(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_307_ALLOW_REDIRECT_POST_WITH_SEEKABLE,"
+def test_test_HTTP_307_ALLOW_REDIRECT_POST_WITH_SEEKABLE_basic_case():
+    # TODO: Import test_HTTP_307_ALLOW_REDIRECT_POST_WITH_SEEKABLE from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_307_ALLOW_REDIRECT_POST_WITH_SEEKABLE(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_302_TOO_MANY_REDIRECTS,"
+def test_test_HTTP_302_TOO_MANY_REDIRECTS_basic_case():
+    # TODO: Import test_HTTP_302_TOO_MANY_REDIRECTS from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_302_TOO_MANY_REDIRECTS(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_302_TOO_MANY_REDIRECTS_WITH_PARAMS,"
+def test_test_HTTP_302_TOO_MANY_REDIRECTS_WITH_PARAMS_basic_case():
+    # TODO: Import test_HTTP_302_TOO_MANY_REDIRECTS_WITH_PARAMS from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_302_TOO_MANY_REDIRECTS_WITH_PARAMS(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_301_changes_post_to_get,"
+def test_test_http_301_changes_post_to_get_basic_case():
+    # TODO: Import test_http_301_changes_post_to_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_301_changes_post_to_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_301_doesnt_change_head_to_get,"
+def test_test_http_301_doesnt_change_head_to_get_basic_case():
+    # TODO: Import test_http_301_doesnt_change_head_to_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_301_doesnt_change_head_to_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_302_changes_post_to_get,"
+def test_test_http_302_changes_post_to_get_basic_case():
+    # TODO: Import test_http_302_changes_post_to_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_302_changes_post_to_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_302_doesnt_change_head_to_get,"
+def test_test_http_302_doesnt_change_head_to_get_basic_case():
+    # TODO: Import test_http_302_doesnt_change_head_to_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_302_doesnt_change_head_to_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_303_changes_post_to_get,"
+def test_test_http_303_changes_post_to_get_basic_case():
+    # TODO: Import test_http_303_changes_post_to_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_303_changes_post_to_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_303_doesnt_change_head_to_get,"
+def test_test_http_303_doesnt_change_head_to_get_basic_case():
+    # TODO: Import test_http_303_doesnt_change_head_to_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_303_doesnt_change_head_to_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_and_body_removal_on_redirect,"
+def test_test_header_and_body_removal_on_redirect_basic_case():
+    # TODO: Import test_header_and_body_removal_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_and_body_removal_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_transfer_enc_removal_on_redirect,"
+def test_test_transfer_enc_removal_on_redirect_basic_case():
+    # TODO: Import test_transfer_enc_removal_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_transfer_enc_removal_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_fragment_maintained_on_redirect,"
+def test_test_fragment_maintained_on_redirect_basic_case():
+    # TODO: Import test_fragment_maintained_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_fragment_maintained_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_200_OK_GET_WITH_PARAMS,"
+def test_test_HTTP_200_OK_GET_WITH_PARAMS_basic_case():
+    # TODO: Import test_HTTP_200_OK_GET_WITH_PARAMS from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_200_OK_GET_WITH_PARAMS(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_200_OK_GET_WITH_MIXED_PARAMS,"
+def test_test_HTTP_200_OK_GET_WITH_MIXED_PARAMS_basic_case():
+    # TODO: Import test_HTTP_200_OK_GET_WITH_MIXED_PARAMS from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_200_OK_GET_WITH_MIXED_PARAMS(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_set_cookie_on_301,"
+def test_test_set_cookie_on_301_basic_case():
+    # TODO: Import test_set_cookie_on_301 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_set_cookie_on_301(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_sent_on_redirect,"
+def test_test_cookie_sent_on_redirect_basic_case():
+    # TODO: Import test_cookie_sent_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_sent_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_removed_on_expire,"
+def test_test_cookie_removed_on_expire_basic_case():
+    # TODO: Import test_cookie_removed_on_expire from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_removed_on_expire(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_quote_wrapped,"
+def test_test_cookie_quote_wrapped_basic_case():
+    # TODO: Import test_cookie_quote_wrapped from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_quote_wrapped(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_persists_via_api,"
+def test_test_cookie_persists_via_api_basic_case():
+    # TODO: Import test_cookie_persists_via_api from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_persists_via_api(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_request_cookie_overrides_session_cookie,"
+def test_test_request_cookie_overrides_session_cookie_basic_case():
+    # TODO: Import test_request_cookie_overrides_session_cookie from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_cookie_overrides_session_cookie(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_request_cookies_not_persisted,"
+def test_test_request_cookies_not_persisted_basic_case():
+    # TODO: Import test_request_cookies_not_persisted from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_cookies_not_persisted(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_generic_cookiejar_works,"
+def test_test_generic_cookiejar_works_basic_case():
+    # TODO: Import test_generic_cookiejar_works from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_generic_cookiejar_works(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_param_cookiejar_works,"
+def test_test_param_cookiejar_works_basic_case():
+    # TODO: Import test_param_cookiejar_works from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_param_cookiejar_works(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookielib_cookiejar_on_redirect,"
+def test_test_cookielib_cookiejar_on_redirect_basic_case():
+    # TODO: Import test_cookielib_cookiejar_on_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookielib_cookiejar_on_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_requests_in_history_are_not_overridden,"
+def test_test_requests_in_history_are_not_overridden_basic_case():
+    # TODO: Import test_requests_in_history_are_not_overridden from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_requests_in_history_are_not_overridden(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_history_is_always_a_list,"
+def test_test_history_is_always_a_list_basic_case():
+    # TODO: Import test_history_is_always_a_list from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_history_is_always_a_list(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_headers_on_session_with_None_are_not_sent,"
+def test_test_headers_on_session_with_None_are_not_sent_basic_case():
+    # TODO: Import test_headers_on_session_with_None_are_not_sent from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_headers_on_session_with_None_are_not_sent(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_headers_preserve_order,"
+def test_test_headers_preserve_order_basic_case():
+    # TODO: Import test_headers_preserve_order from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_headers_preserve_order(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_user_agent_transfers,"
+def test_test_user_agent_transfers_basic_case():
+    # TODO: Import test_user_agent_transfers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_user_agent_transfers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_200_OK_HEAD,"
+def test_test_HTTP_200_OK_HEAD_basic_case():
+    # TODO: Import test_HTTP_200_OK_HEAD from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_200_OK_HEAD(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_HTTP_200_OK_PUT,"
+def test_test_HTTP_200_OK_PUT_basic_case():
+    # TODO: Import test_HTTP_200_OK_PUT from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_HTTP_200_OK_PUT(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_BASICAUTH_TUPLE_HTTP_200_OK_GET,"
+def test_test_BASICAUTH_TUPLE_HTTP_200_OK_GET_basic_case():
+    # TODO: Import test_BASICAUTH_TUPLE_HTTP_200_OK_GET from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_BASICAUTH_TUPLE_HTTP_200_OK_GET(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_set_basicauth,"
+def test_test_set_basicauth_basic_case():
+    # TODO: Import test_set_basicauth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_set_basicauth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_basicauth_encodes_byte_strings,"
+def test_test_basicauth_encodes_byte_strings_basic_case():
+    # TODO: Import test_basicauth_encodes_byte_strings from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basicauth_encodes_byte_strings(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_errors,"
+def test_test_errors_basic_case():
+    # TODO: Import test_errors from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_errors(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_error,"
+def test_test_proxy_error_basic_case():
+    # TODO: Import test_proxy_error from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_error(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_error_on_bad_url,"
+def test_test_proxy_error_on_bad_url_basic_case():
+    # TODO: Import test_proxy_error_on_bad_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_error_on_bad_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_respect_proxy_env_on_send_self_prepared_request,"
+def test_test_respect_proxy_env_on_send_self_prepared_request_basic_case():
+    # TODO: Import test_respect_proxy_env_on_send_self_prepared_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_respect_proxy_env_on_send_self_prepared_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_respect_proxy_env_on_send_session_prepared_request,"
+def test_test_respect_proxy_env_on_send_session_prepared_request_basic_case():
+    # TODO: Import test_respect_proxy_env_on_send_session_prepared_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_respect_proxy_env_on_send_session_prepared_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_respect_proxy_env_on_send_with_redirects,"
+def test_test_respect_proxy_env_on_send_with_redirects_basic_case():
+    # TODO: Import test_respect_proxy_env_on_send_with_redirects from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_respect_proxy_env_on_send_with_redirects(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_respect_proxy_env_on_get,"
+def test_test_respect_proxy_env_on_get_basic_case():
+    # TODO: Import test_respect_proxy_env_on_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_respect_proxy_env_on_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_respect_proxy_env_on_request,"
+def test_test_respect_proxy_env_on_request_basic_case():
+    # TODO: Import test_respect_proxy_env_on_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_respect_proxy_env_on_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_authorization_preserved_on_request,"
+def test_test_proxy_authorization_preserved_on_request_basic_case():
+    # TODO: Import test_proxy_authorization_preserved_on_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_authorization_preserved_on_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_authorization_not_appended_to_https_request,"
+def test_test_proxy_authorization_not_appended_to_https_request_basic_case():
+    # TODO: Import test_proxy_authorization_not_appended_to_https_request from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_authorization_not_appended_to_https_request(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_basicauth_with_netrc,"
+def test_test_basicauth_with_netrc_basic_case():
+    # TODO: Import test_basicauth_with_netrc from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basicauth_with_netrc(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_basicauth_with_netrc_leak,"
+def test_test_basicauth_with_netrc_leak_basic_case():
+    # TODO: Import test_basicauth_with_netrc_leak from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basicauth_with_netrc_leak(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_DIGEST_HTTP_200_OK_GET,"
+def test_test_DIGEST_HTTP_200_OK_GET_basic_case():
+    # TODO: Import test_DIGEST_HTTP_200_OK_GET from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_DIGEST_HTTP_200_OK_GET(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_DIGEST_AUTH_RETURNS_COOKIE,"
+def test_test_DIGEST_AUTH_RETURNS_COOKIE_basic_case():
+    # TODO: Import test_DIGEST_AUTH_RETURNS_COOKIE from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_DIGEST_AUTH_RETURNS_COOKIE(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_DIGEST_AUTH_SETS_SESSION_COOKIES,"
+def test_test_DIGEST_AUTH_SETS_SESSION_COOKIES_basic_case():
+    # TODO: Import test_DIGEST_AUTH_SETS_SESSION_COOKIES from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_DIGEST_AUTH_SETS_SESSION_COOKIES(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_DIGEST_STREAM,"
+def test_test_DIGEST_STREAM_basic_case():
+    # TODO: Import test_DIGEST_STREAM from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_DIGEST_STREAM(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_DIGESTAUTH_WRONG_HTTP_401_GET,"
+def test_test_DIGESTAUTH_WRONG_HTTP_401_GET_basic_case():
+    # TODO: Import test_DIGESTAUTH_WRONG_HTTP_401_GET from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_DIGESTAUTH_WRONG_HTTP_401_GET(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_DIGESTAUTH_QUOTES_QOP_VALUE,"
+def test_test_DIGESTAUTH_QUOTES_QOP_VALUE_basic_case():
+    # TODO: Import test_DIGESTAUTH_QUOTES_QOP_VALUE from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_DIGESTAUTH_QUOTES_QOP_VALUE(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_POSTBIN_GET_POST_FILES,"
+def test_test_POSTBIN_GET_POST_FILES_basic_case():
+    # TODO: Import test_POSTBIN_GET_POST_FILES from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_POSTBIN_GET_POST_FILES(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_invalid_files_input,"
+def test_test_invalid_files_input_basic_case():
+    # TODO: Import test_invalid_files_input from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid_files_input(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_POSTBIN_SEEKED_OBJECT_WITH_NO_ITER,"
+def test_test_POSTBIN_SEEKED_OBJECT_WITH_NO_ITER_basic_case():
+    # TODO: Import test_POSTBIN_SEEKED_OBJECT_WITH_NO_ITER from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_POSTBIN_SEEKED_OBJECT_WITH_NO_ITER(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_POSTBIN_GET_POST_FILES_WITH_DATA,"
+def test_test_POSTBIN_GET_POST_FILES_WITH_DATA_basic_case():
+    # TODO: Import test_POSTBIN_GET_POST_FILES_WITH_DATA from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_POSTBIN_GET_POST_FILES_WITH_DATA(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_post_with_custom_mapping,"
+def test_test_post_with_custom_mapping_basic_case():
+    # TODO: Import test_post_with_custom_mapping from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_post_with_custom_mapping(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_conflicting_post_params,"
+def test_test_conflicting_post_params_basic_case():
+    # TODO: Import test_conflicting_post_params from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_conflicting_post_params(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_request_ok_set,"
+def test_test_request_ok_set_basic_case():
+    # TODO: Import test_request_ok_set from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_ok_set(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_status_raising,"
+def test_test_status_raising_basic_case():
+    # TODO: Import test_status_raising from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_status_raising(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_decompress_gzip,"
+def test_test_decompress_gzip_basic_case():
+    # TODO: Import test_decompress_gzip from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_decompress_gzip(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unicode_get,"
+def test_test_unicode_get_basic_case():
+    # TODO: Import test_unicode_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unicode_header_name,"
+def test_test_unicode_header_name_basic_case():
+    # TODO: Import test_unicode_header_name from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_header_name(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_pyopenssl_redirect,"
+def test_test_pyopenssl_redirect_basic_case():
+    # TODO: Import test_pyopenssl_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_pyopenssl_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_invalid_ca_certificate_path,"
+def test_test_invalid_ca_certificate_path_basic_case():
+    # TODO: Import test_invalid_ca_certificate_path from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid_ca_certificate_path(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_invalid_ssl_certificate_files,"
+def test_test_invalid_ssl_certificate_files_basic_case():
+    # TODO: Import test_invalid_ssl_certificate_files from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid_ssl_certificate_files(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_env_cert_bundles,"
+def test_test_env_cert_bundles_basic_case():
+    # TODO: Import test_env_cert_bundles from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_env_cert_bundles(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_with_certificate,"
+def test_test_http_with_certificate_basic_case():
+    # TODO: Import test_http_with_certificate from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_with_certificate(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_https_warnings,"
+def test_test_https_warnings_basic_case():
+    # TODO: Import test_https_warnings from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_https_warnings(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_certificate_failure,"
+def test_test_certificate_failure_basic_case():
+    # TODO: Import test_certificate_failure from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_certificate_failure(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_urlencoded_get_query_multivalued_param,"
+def test_test_urlencoded_get_query_multivalued_param_basic_case():
+    # TODO: Import test_urlencoded_get_query_multivalued_param from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_urlencoded_get_query_multivalued_param(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_form_encoded_post_query_multivalued_element,"
+def test_test_form_encoded_post_query_multivalued_element_basic_case():
+    # TODO: Import test_form_encoded_post_query_multivalued_element from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_form_encoded_post_query_multivalued_element(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_different_encodings_dont_break_post,"
+def test_test_different_encodings_dont_break_post_basic_case():
+    # TODO: Import test_different_encodings_dont_break_post from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_different_encodings_dont_break_post(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_post_named_tempfile,"
+def test_test_post_named_tempfile_basic_case():
+    # TODO: Import test_post_named_tempfile from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_post_named_tempfile(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_post_getattr_proxy_read_only,"
+def test_test_post_getattr_proxy_read_only_basic_case():
+    # TODO: Import test_post_getattr_proxy_read_only from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_post_getattr_proxy_read_only(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unicode_multipart_post,"
+def test_test_unicode_multipart_post_basic_case():
+    # TODO: Import test_unicode_multipart_post from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_multipart_post(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unicode_multipart_post_fieldnames,"
+def test_test_unicode_multipart_post_fieldnames_basic_case():
+    # TODO: Import test_unicode_multipart_post_fieldnames from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_multipart_post_fieldnames(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unicode_method_name,"
+def test_test_unicode_method_name_basic_case():
+    # TODO: Import test_unicode_method_name from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_method_name(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unicode_method_name_with_request_object,"
+def test_test_unicode_method_name_with_request_object_basic_case():
+    # TODO: Import test_unicode_method_name_with_request_object from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_method_name_with_request_object(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_non_prepared_request_error,"
+def test_test_non_prepared_request_error_basic_case():
+    # TODO: Import test_non_prepared_request_error from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_non_prepared_request_error(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_custom_content_type,"
+def test_test_custom_content_type_basic_case():
+    # TODO: Import test_custom_content_type from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_custom_content_type(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_hook_receives_request_arguments,"
+def test_test_hook_receives_request_arguments_basic_case():
+    # TODO: Import test_hook_receives_request_arguments from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_hook_receives_request_arguments(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_hooks_are_used_with_no_request_hooks,"
+def test_test_session_hooks_are_used_with_no_request_hooks_basic_case():
+    # TODO: Import test_session_hooks_are_used_with_no_request_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_hooks_are_used_with_no_request_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_hooks_are_overridden_by_request_hooks,"
+def test_test_session_hooks_are_overridden_by_request_hooks_basic_case():
+    # TODO: Import test_session_hooks_are_overridden_by_request_hooks from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_hooks_are_overridden_by_request_hooks(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepared_request_hook,"
+def test_test_prepared_request_hook_basic_case():
+    # TODO: Import test_prepared_request_hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepared_request_hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepared_from_session,"
+def test_test_prepared_from_session_basic_case():
+    # TODO: Import test_prepared_from_session from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepared_from_session(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepare_request_with_bytestring_url,"
+def test_test_prepare_request_with_bytestring_url_basic_case():
+    # TODO: Import test_prepare_request_with_bytestring_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepare_request_with_bytestring_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_request_with_bytestring_host,"
+def test_test_request_with_bytestring_host_basic_case():
+    # TODO: Import test_request_with_bytestring_host from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_with_bytestring_host(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_links,"
+def test_test_links_basic_case():
+    # TODO: Import test_links from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_links(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_parameters,"
+def test_test_cookie_parameters_basic_case():
+    # TODO: Import test_cookie_parameters from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_parameters(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_as_dict_keeps_len,"
+def test_test_cookie_as_dict_keeps_len_basic_case():
+    # TODO: Import test_cookie_as_dict_keeps_len from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_as_dict_keeps_len(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_as_dict_keeps_items,"
+def test_test_cookie_as_dict_keeps_items_basic_case():
+    # TODO: Import test_cookie_as_dict_keeps_items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_as_dict_keeps_items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_as_dict_keys,"
+def test_test_cookie_as_dict_keys_basic_case():
+    # TODO: Import test_cookie_as_dict_keys from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_as_dict_keys(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_as_dict_values,"
+def test_test_cookie_as_dict_values_basic_case():
+    # TODO: Import test_cookie_as_dict_values from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_as_dict_values(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_as_dict_items,"
+def test_test_cookie_as_dict_items_basic_case():
+    # TODO: Import test_cookie_as_dict_items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_as_dict_items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_duplicate_names_different_domains,"
+def test_test_cookie_duplicate_names_different_domains_basic_case():
+    # TODO: Import test_cookie_duplicate_names_different_domains from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_duplicate_names_different_domains(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_duplicate_names_raises_cookie_conflict_error,"
+def test_test_cookie_duplicate_names_raises_cookie_conflict_error_basic_case():
+    # TODO: Import test_cookie_duplicate_names_raises_cookie_conflict_error from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_duplicate_names_raises_cookie_conflict_error(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cookie_policy_copy,"
+def test_test_cookie_policy_copy_basic_case():
+    # TODO: Import test_cookie_policy_copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cookie_policy_copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_time_elapsed_blank,"
+def test_test_time_elapsed_blank_basic_case():
+    # TODO: Import test_time_elapsed_blank from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_time_elapsed_blank(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_empty_response_has_content_none,"
+def test_test_empty_response_has_content_none_basic_case():
+    # TODO: Import test_empty_response_has_content_none from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_empty_response_has_content_none(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_is_iterable,"
+def test_test_response_is_iterable_basic_case():
+    # TODO: Import test_response_is_iterable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_is_iterable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_decode_unicode,"
+def test_test_response_decode_unicode_basic_case():
+    # TODO: Import test_response_decode_unicode from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_decode_unicode(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_reason_unicode,"
+def test_test_response_reason_unicode_basic_case():
+    # TODO: Import test_response_reason_unicode from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_reason_unicode(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_reason_unicode_fallback,"
+def test_test_response_reason_unicode_fallback_basic_case():
+    # TODO: Import test_response_reason_unicode_fallback from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_reason_unicode_fallback(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_chunk_size_type,"
+def test_test_response_chunk_size_type_basic_case():
+    # TODO: Import test_response_chunk_size_type from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_chunk_size_type(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_iter_content_wraps_exceptions,"
+def test_test_iter_content_wraps_exceptions_basic_case():
+    # TODO: Import test_iter_content_wraps_exceptions from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_iter_content_wraps_exceptions(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_request_and_response_are_pickleable,"
+def test_test_request_and_response_are_pickleable_basic_case():
+    # TODO: Import test_request_and_response_are_pickleable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_and_response_are_pickleable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepared_request_is_pickleable,"
+def test_test_prepared_request_is_pickleable_basic_case():
+    # TODO: Import test_prepared_request_is_pickleable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepared_request_is_pickleable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepared_request_with_file_is_pickleable,"
+def test_test_prepared_request_with_file_is_pickleable_basic_case():
+    # TODO: Import test_prepared_request_with_file_is_pickleable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepared_request_with_file_is_pickleable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepared_request_with_hook_is_pickleable,"
+def test_test_prepared_request_with_hook_is_pickleable_basic_case():
+    # TODO: Import test_prepared_request_with_hook_is_pickleable from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepared_request_with_hook_is_pickleable(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_cannot_send_unprepared_requests,"
+def test_test_cannot_send_unprepared_requests_basic_case():
+    # TODO: Import test_cannot_send_unprepared_requests from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_cannot_send_unprepared_requests(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_http_error,"
+def test_test_http_error_basic_case():
+    # TODO: Import test_http_error from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_http_error(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_pickling,"
+def test_test_session_pickling_basic_case():
+    # TODO: Import test_session_pickling from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_pickling(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_fixes_1329,"
+def test_test_fixes_1329_basic_case():
+    # TODO: Import test_fixes_1329 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_fixes_1329(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_uppercase_scheme_redirect,"
+def test_test_uppercase_scheme_redirect_basic_case():
+    # TODO: Import test_uppercase_scheme_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_uppercase_scheme_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_transport_adapter_ordering,"
+def test_test_transport_adapter_ordering_basic_case():
+    # TODO: Import test_transport_adapter_ordering from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_transport_adapter_ordering(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_get_adapter_prefix_matching,"
+def test_test_session_get_adapter_prefix_matching_basic_case():
+    # TODO: Import test_session_get_adapter_prefix_matching from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_get_adapter_prefix_matching(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_get_adapter_prefix_matching_mixed_case,"
+def test_test_session_get_adapter_prefix_matching_mixed_case_basic_case():
+    # TODO: Import test_session_get_adapter_prefix_matching_mixed_case from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_get_adapter_prefix_matching_mixed_case(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_get_adapter_prefix_matching_is_case_insensitive,"
+def test_test_session_get_adapter_prefix_matching_is_case_insensitive_basic_case():
+    # TODO: Import test_session_get_adapter_prefix_matching_is_case_insensitive from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_get_adapter_prefix_matching_is_case_insensitive(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_get_adapter_prefix_with_trailing_slash,"
+def test_test_session_get_adapter_prefix_with_trailing_slash_basic_case():
+    # TODO: Import test_session_get_adapter_prefix_with_trailing_slash from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_get_adapter_prefix_with_trailing_slash(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_get_adapter_prefix_without_trailing_slash,"
+def test_test_session_get_adapter_prefix_without_trailing_slash_basic_case():
+    # TODO: Import test_session_get_adapter_prefix_without_trailing_slash from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_get_adapter_prefix_without_trailing_slash(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_remove_is_case_insensitive,"
+def test_test_header_remove_is_case_insensitive_basic_case():
+    # TODO: Import test_header_remove_is_case_insensitive from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_remove_is_case_insensitive(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_params_are_merged_case_sensitive,"
+def test_test_params_are_merged_case_sensitive_basic_case():
+    # TODO: Import test_params_are_merged_case_sensitive from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_params_are_merged_case_sensitive(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_long_authinfo_in_url,"
+def test_test_long_authinfo_in_url_basic_case():
+    # TODO: Import test_long_authinfo_in_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_long_authinfo_in_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_keys_are_native,"
+def test_test_header_keys_are_native_basic_case():
+    # TODO: Import test_header_keys_are_native from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_keys_are_native(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_validation,"
+def test_test_header_validation_basic_case():
+    # TODO: Import test_header_validation from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_validation(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_value_not_str,"
+def test_test_header_value_not_str_basic_case():
+    # TODO: Import test_header_value_not_str from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_value_not_str(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_no_return_chars,"
+def test_test_header_no_return_chars_basic_case():
+    # TODO: Import test_header_no_return_chars from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_no_return_chars(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_no_leading_space,"
+def test_test_header_no_leading_space_basic_case():
+    # TODO: Import test_header_no_leading_space from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_no_leading_space(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_header_with_subclass_types,"
+def test_test_header_with_subclass_types_basic_case():
+    # TODO: Import test_header_with_subclass_types from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_header_with_subclass_types(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_can_send_objects_with_files,"
+def test_test_can_send_objects_with_files_basic_case():
+    # TODO: Import test_can_send_objects_with_files from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_can_send_objects_with_files(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_can_send_file_object_with_non_string_filename,"
+def test_test_can_send_file_object_with_non_string_filename_basic_case():
+    # TODO: Import test_can_send_file_object_with_non_string_filename from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_can_send_file_object_with_non_string_filename(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_autoset_header_values_are_native,"
+def test_test_autoset_header_values_are_native_basic_case():
+    # TODO: Import test_autoset_header_values_are_native from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_autoset_header_values_are_native(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_nonhttp_schemes_dont_check_URLs,"
+def test_test_nonhttp_schemes_dont_check_URLs_basic_case():
+    # TODO: Import test_nonhttp_schemes_dont_check_URLs from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_nonhttp_schemes_dont_check_URLs(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_auth_is_stripped_on_http_downgrade,"
+def test_test_auth_is_stripped_on_http_downgrade_basic_case():
+    # TODO: Import test_auth_is_stripped_on_http_downgrade from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_auth_is_stripped_on_http_downgrade(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_auth_is_retained_for_redirect_on_host,"
+def test_test_auth_is_retained_for_redirect_on_host_basic_case():
+    # TODO: Import test_auth_is_retained_for_redirect_on_host from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_auth_is_retained_for_redirect_on_host(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_should_strip_auth_host_change,"
+def test_test_should_strip_auth_host_change_basic_case():
+    # TODO: Import test_should_strip_auth_host_change from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_strip_auth_host_change(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_should_strip_auth_http_downgrade,"
+def test_test_should_strip_auth_http_downgrade_basic_case():
+    # TODO: Import test_should_strip_auth_http_downgrade from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_strip_auth_http_downgrade(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_should_strip_auth_https_upgrade,"
+def test_test_should_strip_auth_https_upgrade_basic_case():
+    # TODO: Import test_should_strip_auth_https_upgrade from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_strip_auth_https_upgrade(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_should_strip_auth_port_change,"
+def test_test_should_strip_auth_port_change_basic_case():
+    # TODO: Import test_should_strip_auth_port_change from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_strip_auth_port_change(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_should_strip_auth_default_port,"
+def test_test_should_strip_auth_default_port_basic_case():
+    # TODO: Import test_should_strip_auth_default_port from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_strip_auth_default_port(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_manual_redirect_with_partial_body_read,"
+def test_test_manual_redirect_with_partial_body_read_basic_case():
+    # TODO: Import test_manual_redirect_with_partial_body_read from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_manual_redirect_with_partial_body_read(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_prepare_body_position_non_stream,"
+def test_test_prepare_body_position_non_stream_basic_case():
+    # TODO: Import test_prepare_body_position_non_stream from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepare_body_position_non_stream(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_rewind_body,"
+def test_test_rewind_body_basic_case():
+    # TODO: Import test_rewind_body from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_rewind_body(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_rewind_partially_read_body,"
+def test_test_rewind_partially_read_body_basic_case():
+    # TODO: Import test_rewind_partially_read_body from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_rewind_partially_read_body(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_rewind_body_no_seek,"
+def test_test_rewind_body_no_seek_basic_case():
+    # TODO: Import test_rewind_body_no_seek from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_rewind_body_no_seek(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_rewind_body_failed_seek,"
+def test_test_rewind_body_failed_seek_basic_case():
+    # TODO: Import test_rewind_body_failed_seek from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_rewind_body_failed_seek(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_rewind_body_failed_tell,"
+def test_test_rewind_body_failed_tell_basic_case():
+    # TODO: Import test_rewind_body_failed_tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_rewind_body_failed_tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_getattr_proxy_stream_follows_redirect,"
+def test_test_getattr_proxy_stream_follows_redirect_basic_case():
+    # TODO: Import test_getattr_proxy_stream_follows_redirect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_getattr_proxy_stream_follows_redirect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_redirect_with_wrong_gzipped_header,"
+def test_test_redirect_with_wrong_gzipped_header_basic_case():
+    # TODO: Import test_redirect_with_wrong_gzipped_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_redirect_with_wrong_gzipped_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_basic_auth_str_is_always_native,"
+def test_test_basic_auth_str_is_always_native_basic_case():
+    # TODO: Import test_basic_auth_str_is_always_native from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basic_auth_str_is_always_native(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_requests_history_is_saved,"
+def test_test_requests_history_is_saved_basic_case():
+    # TODO: Import test_requests_history_is_saved from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_requests_history_is_saved(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_json_param_post_content_type_works,"
+def test_test_json_param_post_content_type_works_basic_case():
+    # TODO: Import test_json_param_post_content_type_works from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_param_post_content_type_works(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_json_param_post_should_not_override_data_param,"
+def test_test_json_param_post_should_not_override_data_param_basic_case():
+    # TODO: Import test_json_param_post_should_not_override_data_param from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_param_post_should_not_override_data_param(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_iter_lines,"
+def test_test_response_iter_lines_basic_case():
+    # TODO: Import test_response_iter_lines from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_iter_lines(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_context_manager,"
+def test_test_response_context_manager_basic_case():
+    # TODO: Import test_response_context_manager from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_context_manager(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_unconsumed_session_response_closes_connection,"
+def test_test_unconsumed_session_response_closes_connection_basic_case():
+    # TODO: Import test_unconsumed_session_response_closes_connection from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unconsumed_session_response_closes_connection(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_iter_lines_reentrant,"
+def test_test_response_iter_lines_reentrant_basic_case():
+    # TODO: Import test_response_iter_lines_reentrant from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_iter_lines_reentrant(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_session_close_proxy_clear,"
+def test_test_session_close_proxy_clear_basic_case():
+    # TODO: Import test_session_close_proxy_clear from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_session_close_proxy_clear(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_auth,"
+def test_test_proxy_auth_basic_case():
+    # TODO: Import test_proxy_auth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_auth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_proxy_auth_empty_pass,"
+def test_test_proxy_auth_empty_pass_basic_case():
+    # TODO: Import test_proxy_auth_empty_pass from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_proxy_auth_empty_pass(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_json_when_content_is_None,"
+def test_test_response_json_when_content_is_None_basic_case():
+    # TODO: Import test_response_json_when_content_is_None from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_json_when_content_is_None(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_response_without_release_conn,"
+def test_test_response_without_release_conn_basic_case():
+    # TODO: Import test_response_without_release_conn from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_response_without_release_conn(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_empty_stream_with_auth_does_not_set_content_length_header,"
+def test_test_empty_stream_with_auth_does_not_set_content_length_header_basic_case():
+    # TODO: Import test_empty_stream_with_auth_does_not_set_content_length_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_empty_stream_with_auth_does_not_set_content_length_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_stream_with_auth_does_not_set_transfer_encoding_header,"
+def test_test_stream_with_auth_does_not_set_transfer_encoding_header_basic_case():
+    # TODO: Import test_stream_with_auth_does_not_set_transfer_encoding_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_stream_with_auth_does_not_set_transfer_encoding_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_chunked_upload_does_not_set_content_length_header,"
+def test_test_chunked_upload_does_not_set_content_length_header_basic_case():
+    # TODO: Import test_chunked_upload_does_not_set_content_length_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_chunked_upload_does_not_set_content_length_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_custom_redirect_mixin,"
+def test_test_custom_redirect_mixin_basic_case():
+    # TODO: Import test_custom_redirect_mixin from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_custom_redirect_mixin(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_init,"
+def test_test_init_basic_case():
+    # TODO: Import test_init from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_init(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_docstring_example,"
+def test_test_docstring_example_basic_case():
+    # TODO: Import test_docstring_example from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_docstring_example(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_len,"
+def test_test_len_basic_case():
+    # TODO: Import test_len from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_len(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_getitem,"
+def test_test_getitem_basic_case():
+    # TODO: Import test_getitem from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_getitem(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_fixes_649,"
+def test_test_fixes_649_basic_case():
+    # TODO: Import test_fixes_649 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_fixes_649(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_delitem,"
+def test_test_delitem_basic_case():
+    # TODO: Import test_delitem from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_delitem(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_contains,"
+def test_test_contains_basic_case():
+    # TODO: Import test_contains from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_contains(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_get,"
+def test_test_get_basic_case():
+    # TODO: Import test_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_update,"
+def test_test_update_basic_case():
+    # TODO: Import test_update from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_update(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_update_retains_unchanged,"
+def test_test_update_retains_unchanged_basic_case():
+    # TODO: Import test_update_retains_unchanged from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_update_retains_unchanged(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_iter,"
+def test_test_iter_basic_case():
+    # TODO: Import test_iter from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_iter(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_equality,"
+def test_test_equality_basic_case():
+    # TODO: Import test_equality from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_equality(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_setdefault,"
+def test_test_setdefault_basic_case():
+    # TODO: Import test_setdefault from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_setdefault(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_lower_items,"
+def test_test_lower_items_basic_case():
+    # TODO: Import test_lower_items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_lower_items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_preserve_key_case,"
+def test_test_preserve_key_case_basic_case():
+    # TODO: Import test_preserve_key_case from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_preserve_key_case(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_preserve_last_key_case,"
+def test_test_preserve_last_key_case_basic_case():
+    # TODO: Import test_preserve_last_key_case from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_preserve_last_key_case(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_copy,"
+def test_test_copy_basic_case():
+    # TODO: Import test_copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_expires_valid_str,"
+def test_test_expires_valid_str_basic_case():
+    # TODO: Import test_expires_valid_str from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_expires_valid_str(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_expires_invalid_int,"
+def test_test_expires_invalid_int_basic_case():
+    # TODO: Import test_expires_invalid_int from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_expires_invalid_int(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_expires_none,"
+def test_test_expires_none_basic_case():
+    # TODO: Import test_expires_none from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_expires_none(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_max_age_valid_int,"
+def test_test_max_age_valid_int_basic_case():
+    # TODO: Import test_max_age_valid_int from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_max_age_valid_int(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_max_age_invalid_str,"
+def test_test_max_age_invalid_str_basic_case():
+    # TODO: Import test_max_age_invalid_str from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_max_age_invalid_str(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_stream_timeout,"
+def test_test_stream_timeout_basic_case():
+    # TODO: Import test_stream_timeout from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_stream_timeout(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_invalid_timeout,"
+def test_test_invalid_timeout_basic_case():
+    # TODO: Import test_invalid_timeout from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid_timeout(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_none_timeout,"
+def test_test_none_timeout_basic_case():
+    # TODO: Import test_none_timeout from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_none_timeout(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_read_timeout,"
+def test_test_read_timeout_basic_case():
+    # TODO: Import test_read_timeout from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_read_timeout(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_connect_timeout,"
+def test_test_connect_timeout_basic_case():
+    # TODO: Import test_connect_timeout from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_connect_timeout(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_total_timeout_connect,"
+def test_test_total_timeout_connect_basic_case():
+    # TODO: Import test_total_timeout_connect from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_total_timeout_connect(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_encoded_methods,"
+def test_test_encoded_methods_basic_case():
+    # TODO: Import test_encoded_methods from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_encoded_methods(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,send,"
+def test_send_basic_case():
+    # TODO: Import send from the project module.
+    # TODO: Prepare valid inputs.
+    # result = send(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,build_response,"
+def test_build_response_basic_case():
+    # TODO: Import build_response from the project module.
+    # TODO: Prepare valid inputs.
+    # result = build_response(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_preparing_url,"
+def test_test_preparing_url_basic_case():
+    # TODO: Import test_preparing_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_preparing_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_preparing_bad_url,"
+def test_test_preparing_bad_url_basic_case():
+    # TODO: Import test_preparing_bad_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_preparing_bad_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_redirecting_to_bad_url,"
+def test_test_redirecting_to_bad_url_basic_case():
+    # TODO: Import test_redirecting_to_bad_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_redirecting_to_bad_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_url_mutation,"
+def test_test_url_mutation_basic_case():
+    # TODO: Import test_url_mutation from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_url_mutation(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_parameters_for_nonstandard_schemes,"
+def test_test_parameters_for_nonstandard_schemes_basic_case():
+    # TODO: Import test_parameters_for_nonstandard_schemes from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_parameters_for_nonstandard_schemes(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_post_json_nan,"
+def test_test_post_json_nan_basic_case():
+    # TODO: Import test_post_json_nan from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_post_json_nan(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_json_decode_compatibility,"
+def test_test_json_decode_compatibility_basic_case():
+    # TODO: Import test_json_decode_compatibility from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_decode_compatibility(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_json_decode_persists_doc_attr,"
+def test_test_json_decode_persists_doc_attr_basic_case():
+    # TODO: Import test_json_decode_persists_doc_attr from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_json_decode_persists_doc_attr(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_status_code_425,"
+def test_test_status_code_425_basic_case():
+    # TODO: Import test_status_code_425 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_status_code_425(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_different_connection_pool_for_tls_settings_verify_True,"
+def test_test_different_connection_pool_for_tls_settings_verify_True_basic_case():
+    # TODO: Import test_different_connection_pool_for_tls_settings_verify_True from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_different_connection_pool_for_tls_settings_verify_True(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_different_connection_pool_for_tls_settings_verify_bundle_expired_cert,"
+def test_test_different_connection_pool_for_tls_settings_verify_bundle_expired_cert_basic_case():
+    # TODO: Import test_different_connection_pool_for_tls_settings_verify_bundle_expired_cert from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_different_connection_pool_for_tls_settings_verify_bundle_expired_cert(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_different_connection_pool_for_tls_settings_verify_bundle_unexpired_cert,"
+def test_test_different_connection_pool_for_tls_settings_verify_bundle_unexpired_cert_basic_case():
+    # TODO: Import test_different_connection_pool_for_tls_settings_verify_bundle_unexpired_cert from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_different_connection_pool_for_tls_settings_verify_bundle_unexpired_cert(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,test_different_connection_pool_for_mtls_settings,"
+def test_test_different_connection_pool_for_mtls_settings_basic_case():
+    # TODO: Import test_different_connection_pool_for_mtls_settings from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_different_connection_pool_for_mtls_settings(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,hook,"
+def test_hook_basic_case():
+    # TODO: Import hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,hook,"
+def test_hook_basic_case():
+    # TODO: Import hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,hook1,"
+def test_hook1_basic_case():
+    # TODO: Import hook1 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = hook1(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,hook2,"
+def test_hook2_basic_case():
+    # TODO: Import hook2 from the project module.
+    # TODO: Prepare valid inputs.
+    # result = hook2(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,hook,"
+def test_hook_basic_case():
+    # TODO: Import hook from the project module.
+    # TODO: Prepare valid inputs.
+    # result = hook(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,read_mock,"
+def test_read_mock_basic_case():
+    # TODO: Import read_mock from the project module.
+    # TODO: Prepare valid inputs.
+    # result = read_mock(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,build_response,"
+def test_build_response_basic_case():
+    # TODO: Import build_response from the project module.
+    # TODO: Prepare valid inputs.
+    # result = build_response(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,normalize_percent_encode,"
+def test_normalize_percent_encode_basic_case():
+    # TODO: Import normalize_percent_encode from the project module.
+    # TODO: Prepare valid inputs.
+    # result = normalize_percent_encode(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,response_handler,"
+def test_response_handler_basic_case():
+    # TODO: Import response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,response_handler,"
+def test_response_handler_basic_case():
+    # TODO: Import response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,response_handler,"
+def test_response_handler_basic_case():
+    # TODO: Import response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,response_handler,"
+def test_response_handler_basic_case():
+    # TODO: Import response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,get_netrc_auth_mock,"
+def test_get_netrc_auth_mock_basic_case():
+    # TODO: Import get_netrc_auth_mock from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_netrc_auth_mock(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,read,"
+def test_read_basic_case():
+    # TODO: Import read from the project module.
+    # TODO: Prepare valid inputs.
+    # result = read(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,tell,"
+def test_tell_basic_case():
+    # TODO: Import tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,seek,"
+def test_seek_basic_case():
+    # TODO: Import seek from the project module.
+    # TODO: Prepare valid inputs.
+    # result = seek(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,tell,"
+def test_tell_basic_case():
+    # TODO: Import tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,tell,"
+def test_tell_basic_case():
+    # TODO: Import tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,seek,"
+def test_seek_basic_case():
+    # TODO: Import seek from the project module.
+    # TODO: Prepare valid inputs.
+    # result = seek(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,tell,"
+def test_tell_basic_case():
+    # TODO: Import tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_requests.py,get_redirect_target,"
+def test_get_redirect_target_basic_case():
+    # TODO: Import get_redirect_target from the project module.
+    # TODO: Prepare valid inputs.
+    # result = get_redirect_target(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,setup,"
+def test_setup_basic_case():
+    # TODO: Import setup from the project module.
+    # TODO: Prepare valid inputs.
+    # result = setup(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_list,"
+def test_test_list_basic_case():
+    # TODO: Import test_list from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_list(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_getitem,"
+def test_test_getitem_basic_case():
+    # TODO: Import test_getitem from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_getitem(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_delitem,"
+def test_test_delitem_basic_case():
+    # TODO: Import test_delitem from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_delitem(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_lower_items,"
+def test_test_lower_items_basic_case():
+    # TODO: Import test_lower_items from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_lower_items(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_repr,"
+def test_test_repr_basic_case():
+    # TODO: Import test_repr from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_repr(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_copy,"
+def test_test_copy_basic_case():
+    # TODO: Import test_copy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_copy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_instance_equality,"
+def test_test_instance_equality_basic_case():
+    # TODO: Import test_instance_equality from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_instance_equality(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,setup,"
+def test_setup_basic_case():
+    # TODO: Import setup from the project module.
+    # TODO: Prepare valid inputs.
+    # result = setup(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_repr,"
+def test_test_repr_basic_case():
+    # TODO: Import test_repr from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_repr(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_getitem,"
+def test_test_getitem_basic_case():
+    # TODO: Import test_getitem from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_getitem(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_get,"
+def test_test_get_basic_case():
+    # TODO: Import test_get from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_get(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_hasattr,"
+def test_test_hasattr_basic_case():
+    # TODO: Import test_hasattr from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_hasattr(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_getattr,"
+def test_test_getattr_basic_case():
+    # TODO: Import test_getattr from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_getattr(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_structures.py,test_getattr_default,"
+def test_test_getattr_default_basic_case():
+    # TODO: Import test_getattr_default from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_getattr_default(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_basic,"
+def test_test_basic_basic_case():
+    # TODO: Import test_basic from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basic(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_server_closes,"
+def test_test_server_closes_basic_case():
+    # TODO: Import test_server_closes from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_server_closes(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_text_response,"
+def test_test_text_response_basic_case():
+    # TODO: Import test_text_response from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_text_response(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_basic_response,"
+def test_test_basic_response_basic_case():
+    # TODO: Import test_basic_response from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basic_response(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_basic_waiting_server,"
+def test_test_basic_waiting_server_basic_case():
+    # TODO: Import test_basic_waiting_server from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_basic_waiting_server(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_multiple_requests,"
+def test_test_multiple_requests_basic_case():
+    # TODO: Import test_multiple_requests from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_multiple_requests(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_request_recovery,"
+def test_test_request_recovery_basic_case():
+    # TODO: Import test_request_recovery from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_recovery(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_requests_after_timeout_are_not_received,"
+def test_test_requests_after_timeout_are_not_received_basic_case():
+    # TODO: Import test_requests_after_timeout_are_not_received from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_requests_after_timeout_are_not_received(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_request_recovery_with_bigger_timeout,"
+def test_test_request_recovery_with_bigger_timeout_basic_case():
+    # TODO: Import test_request_recovery_with_bigger_timeout from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_request_recovery_with_bigger_timeout(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_server_finishes_on_error,"
+def test_test_server_finishes_on_error_basic_case():
+    # TODO: Import test_server_finishes_on_error from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_server_finishes_on_error(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,test_server_finishes_when_no_connections,"
+def test_test_server_finishes_when_no_connections_basic_case():
+    # TODO: Import test_server_finishes_when_no_connections from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_server_finishes_when_no_connections(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_testserver.py,handler,"
+def test_handler_basic_case():
+    # TODO: Import handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_get_auth_from_url,"
+def test_test_get_auth_from_url_basic_case():
+    # TODO: Import test_get_auth_from_url from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_get_auth_from_url(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_requote_uri_with_unquoted_percents,"
+def test_test_requote_uri_with_unquoted_percents_basic_case():
+    # TODO: Import test_requote_uri_with_unquoted_percents from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_requote_uri_with_unquoted_percents(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_unquote_unreserved,"
+def test_test_unquote_unreserved_basic_case():
+    # TODO: Import test_unquote_unreserved from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unquote_unreserved(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_dotted_netmask,"
+def test_test_dotted_netmask_basic_case():
+    # TODO: Import test_dotted_netmask from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_dotted_netmask(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_select_proxies,"
+def test_test_select_proxies_basic_case():
+    # TODO: Import test_select_proxies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_select_proxies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_parse_dict_header,"
+def test_test_parse_dict_header_basic_case():
+    # TODO: Import test_parse_dict_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_parse_dict_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test__parse_content_type_header,"
+def test_test__parse_content_type_header_basic_case():
+    # TODO: Import test__parse_content_type_header from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test__parse_content_type_header(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_get_encoding_from_headers,"
+def test_test_get_encoding_from_headers_basic_case():
+    # TODO: Import test_get_encoding_from_headers from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_get_encoding_from_headers(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_iter_slices,"
+def test_test_iter_slices_basic_case():
+    # TODO: Import test_iter_slices from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_iter_slices(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_parse_header_links,"
+def test_test_parse_header_links_basic_case():
+    # TODO: Import test_parse_header_links from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_parse_header_links(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_prepend_scheme_if_needed,"
+def test_test_prepend_scheme_if_needed_basic_case():
+    # TODO: Import test_prepend_scheme_if_needed from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_prepend_scheme_if_needed(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_to_native_string,"
+def test_test_to_native_string_basic_case():
+    # TODO: Import test_to_native_string from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_to_native_string(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_urldefragauth,"
+def test_test_urldefragauth_basic_case():
+    # TODO: Import test_urldefragauth from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_urldefragauth(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies,"
+def test_test_should_bypass_proxies_basic_case():
+    # TODO: Import test_should_bypass_proxies from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies_pass_only_hostname,"
+def test_test_should_bypass_proxies_pass_only_hostname_basic_case():
+    # TODO: Import test_should_bypass_proxies_pass_only_hostname from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies_pass_only_hostname(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_add_dict_to_cookiejar,"
+def test_test_add_dict_to_cookiejar_basic_case():
+    # TODO: Import test_add_dict_to_cookiejar from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_add_dict_to_cookiejar(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_unicode_is_ascii,"
+def test_test_unicode_is_ascii_basic_case():
+    # TODO: Import test_unicode_is_ascii from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unicode_is_ascii(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies_no_proxy,"
+def test_test_should_bypass_proxies_no_proxy_basic_case():
+    # TODO: Import test_should_bypass_proxies_no_proxy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies_no_proxy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies_no_proxy_domain_boundary,"
+def test_test_should_bypass_proxies_no_proxy_domain_boundary_basic_case():
+    # TODO: Import test_should_bypass_proxies_no_proxy_domain_boundary from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies_no_proxy_domain_boundary(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies_win_registry,"
+def test_test_should_bypass_proxies_win_registry_basic_case():
+    # TODO: Import test_should_bypass_proxies_win_registry from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies_win_registry(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies_win_registry_bad_values,"
+def test_test_should_bypass_proxies_win_registry_bad_values_basic_case():
+    # TODO: Import test_should_bypass_proxies_win_registry_bad_values from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies_win_registry_bad_values(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_set_environ,"
+def test_test_set_environ_basic_case():
+    # TODO: Import test_set_environ from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_set_environ(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_set_environ_raises_exception,"
+def test_test_set_environ_raises_exception_basic_case():
+    # TODO: Import test_set_environ_raises_exception from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_set_environ_raises_exception(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_should_bypass_proxies_win_registry_ProxyOverride_value,"
+def test_test_should_bypass_proxies_win_registry_ProxyOverride_value_basic_case():
+    # TODO: Import test_should_bypass_proxies_win_registry_ProxyOverride_value from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_should_bypass_proxies_win_registry_ProxyOverride_value(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_io_streams,"
+def test_test_io_streams_basic_case():
+    # TODO: Import test_io_streams from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_io_streams(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_correctly_calculates_len_of_partially_read_file,"
+def test_test_super_len_correctly_calculates_len_of_partially_read_file_basic_case():
+    # TODO: Import test_super_len_correctly_calculates_len_of_partially_read_file from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_correctly_calculates_len_of_partially_read_file(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_handles_files_raising_weird_errors_in_tell,"
+def test_test_super_len_handles_files_raising_weird_errors_in_tell_basic_case():
+    # TODO: Import test_super_len_handles_files_raising_weird_errors_in_tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_handles_files_raising_weird_errors_in_tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_tell_ioerror,"
+def test_test_super_len_tell_ioerror_basic_case():
+    # TODO: Import test_super_len_tell_ioerror from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_tell_ioerror(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_string,"
+def test_test_string_basic_case():
+    # TODO: Import test_string from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_string(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_file,"
+def test_test_file_basic_case():
+    # TODO: Import test_file from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_file(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_tarfile_member,"
+def test_test_tarfile_member_basic_case():
+    # TODO: Import test_tarfile_member from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_tarfile_member(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_with__len__,"
+def test_test_super_len_with__len___basic_case():
+    # TODO: Import test_super_len_with__len__ from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_with__len__(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_with_no__len__,"
+def test_test_super_len_with_no__len___basic_case():
+    # TODO: Import test_super_len_with_no__len__ from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_with_no__len__(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_with_tell,"
+def test_test_super_len_with_tell_basic_case():
+    # TODO: Import test_super_len_with_tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_with_tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_with_fileno,"
+def test_test_super_len_with_fileno_basic_case():
+    # TODO: Import test_super_len_with_fileno from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_with_fileno(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_super_len_with_no_matches,"
+def test_test_super_len_with_no_matches_basic_case():
+    # TODO: Import test_super_len_with_no_matches from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_super_len_with_no_matches(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_works,"
+def test_test_works_basic_case():
+    # TODO: Import test_works from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_works(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_not_vulnerable_to_bad_url_parsing,"
+def test_test_not_vulnerable_to_bad_url_parsing_basic_case():
+    # TODO: Import test_not_vulnerable_to_bad_url_parsing from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_not_vulnerable_to_bad_url_parsing(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_empty_default_credentials_ignored,"
+def test_test_empty_default_credentials_ignored_basic_case():
+    # TODO: Import test_empty_default_credentials_ignored from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_empty_default_credentials_ignored(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_valid,"
+def test_test_valid_basic_case():
+    # TODO: Import test_valid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_valid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_invalid,"
+def test_test_invalid_basic_case():
+    # TODO: Import test_invalid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_valid,"
+def test_test_valid_basic_case():
+    # TODO: Import test_valid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_valid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_is_filename,"
+def test_test_is_filename_basic_case():
+    # TODO: Import test_is_filename from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_is_filename(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,no_proxy,"
+def test_no_proxy_basic_case():
+    # TODO: Import no_proxy from the project module.
+    # TODO: Prepare valid inputs.
+    # result = no_proxy(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_bypass,"
+def test_test_bypass_basic_case():
+    # TODO: Import test_bypass from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_bypass(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_not_bypass,"
+def test_test_not_bypass_basic_case():
+    # TODO: Import test_not_bypass from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_not_bypass(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_bypass_no_proxy_keyword,"
+def test_test_bypass_no_proxy_keyword_basic_case():
+    # TODO: Import test_bypass_no_proxy_keyword from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_bypass_no_proxy_keyword(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_not_bypass_no_proxy_keyword,"
+def test_test_not_bypass_no_proxy_keyword_basic_case():
+    # TODO: Import test_not_bypass_no_proxy_keyword from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_not_bypass_no_proxy_keyword(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_valid,"
+def test_test_valid_basic_case():
+    # TODO: Import test_valid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_valid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_invalid,"
+def test_test_invalid_basic_case():
+    # TODO: Import test_invalid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_valid,"
+def test_test_valid_basic_case():
+    # TODO: Import test_valid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_valid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_invalid,"
+def test_test_invalid_basic_case():
+    # TODO: Import test_invalid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_valid,"
+def test_test_valid_basic_case():
+    # TODO: Import test_valid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_valid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_invalid,"
+def test_test_invalid_basic_case():
+    # TODO: Import test_invalid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_guess_filename_invalid,"
+def test_test_guess_filename_invalid_basic_case():
+    # TODO: Import test_guess_filename_invalid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_guess_filename_invalid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_guess_filename_valid,"
+def test_test_guess_filename_valid_basic_case():
+    # TODO: Import test_guess_filename_valid from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_guess_filename_valid(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_unzipped_paths_unchanged,"
+def test_test_unzipped_paths_unchanged_basic_case():
+    # TODO: Import test_unzipped_paths_unchanged from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_unzipped_paths_unchanged(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_zipped_paths_extracted,"
+def test_test_zipped_paths_extracted_basic_case():
+    # TODO: Import test_zipped_paths_extracted from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_zipped_paths_extracted(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_invalid_unc_path,"
+def test_test_invalid_unc_path_basic_case():
+    # TODO: Import test_invalid_unc_path from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_invalid_unc_path(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_none,"
+def test_test_none_basic_case():
+    # TODO: Import test_none from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_none(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_pragmas,"
+def test_test_pragmas_basic_case():
+    # TODO: Import test_pragmas from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_pragmas(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_precedence,"
+def test_test_precedence_basic_case():
+    # TODO: Import test_precedence from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_precedence(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_encoded,"
+def test_test_encoded_basic_case():
+    # TODO: Import test_encoded from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_encoded(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_bad_utf_like_encoding,"
+def test_test_bad_utf_like_encoding_basic_case():
+    # TODO: Import test_bad_utf_like_encoding from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_bad_utf_like_encoding(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,test_guess_by_bom,"
+def test_test_guess_by_bom_basic_case():
+    # TODO: Import test_guess_by_bom from the project module.
+    # TODO: Prepare valid inputs.
+    # result = test_guess_by_bom(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,OpenKey,"
+def test_OpenKey_basic_case():
+    # TODO: Import OpenKey from the project module.
+    # TODO: Prepare valid inputs.
+    # result = OpenKey(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,QueryValueEx,"
+def test_QueryValueEx_basic_case():
+    # TODO: Import QueryValueEx from the project module.
+    # TODO: Prepare valid inputs.
+    # result = QueryValueEx(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,OpenKey,"
+def test_OpenKey_basic_case():
+    # TODO: Import OpenKey from the project module.
+    # TODO: Prepare valid inputs.
+    # result = OpenKey(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,QueryValueEx,"
+def test_QueryValueEx_basic_case():
+    # TODO: Import QueryValueEx from the project module.
+    # TODO: Prepare valid inputs.
+    # result = QueryValueEx(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,OpenKey,"
+def test_OpenKey_basic_case():
+    # TODO: Import OpenKey from the project module.
+    # TODO: Prepare valid inputs.
+    # result = OpenKey(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,QueryValueEx,"
+def test_QueryValueEx_basic_case():
+    # TODO: Import QueryValueEx from the project module.
+    # TODO: Prepare valid inputs.
+    # result = QueryValueEx(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,Close,"
+def test_Close_basic_case():
+    # TODO: Import Close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = Close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,Close,"
+def test_Close_basic_case():
+    # TODO: Import Close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = Close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,Close,"
+def test_Close_basic_case():
+    # TODO: Import Close from the project module.
+    # TODO: Prepare valid inputs.
+    # result = Close(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,tell,"
+def test_tell_basic_case():
+    # TODO: Import tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,tell,"
+def test_tell_basic_case():
+    # TODO: Import tell from the project module.
+    # TODO: Prepare valid inputs.
+    # result = tell(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/test_utils.py,seek,"
+def test_seek_basic_case():
+    # TODO: Import seek from the project module.
+    # TODO: Prepare valid inputs.
+    # result = seek(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/testserver/server.py,consume_socket_content,"
+def test_consume_socket_content_basic_case():
+    # TODO: Import consume_socket_content from the project module.
+    # TODO: Prepare valid inputs.
+    # result = consume_socket_content(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/testserver/server.py,text_response_server,"
+def test_text_response_server_basic_case():
+    # TODO: Import text_response_server from the project module.
+    # TODO: Prepare valid inputs.
+    # result = text_response_server(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/testserver/server.py,basic_response_server,"
+def test_basic_response_server_basic_case():
+    # TODO: Import basic_response_server from the project module.
+    # TODO: Prepare valid inputs.
+    # result = basic_response_server(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/testserver/server.py,run,"
+def test_run_basic_case():
+    # TODO: Import run from the project module.
+    # TODO: Prepare valid inputs.
+    # result = run(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/testserver/server.py,text_response_handler,"
+def test_text_response_handler_basic_case():
+    # TODO: Import text_response_handler from the project module.
+    # TODO: Prepare valid inputs.
+    # result = text_response_handler(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
+tests/utils.py,override_environ,"
+def test_override_environ_basic_case():
+    # TODO: Import override_environ from the project module.
+    # TODO: Prepare valid inputs.
+    # result = override_environ(...)
+    # TODO: Assert the expected behavior.
+    pass
+"
